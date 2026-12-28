@@ -1,0 +1,52 @@
+[
+    {
+        "french": "apprendre",
+        "english": "to learn",
+        "example": "J'aime apprendre le français. </br> J'apprends le français."
+    },
+    {
+        "french": "bonjour",
+        "english": "hello, hi, good morning",
+        "example": "Bonjour, comment ça va?"
+    },
+    {
+        "french": "chat",
+        "english": "cat",
+        "example": "Le chat est sur le canapé."
+    },
+    {
+        "french": "chien",
+        "english": "dog",
+        "example": "Le chien aboie fort."
+    },
+    {
+        "french": "maison",
+        "english": "house",
+        "example": "La maison est grande et belle."
+    },
+    {
+        "french": "voiture",
+        "english": "car",
+        "example": "J'ai acheté une nouvelle voiture."
+    },
+    {
+        "french": "livre",
+        "english": "book",
+        "example": "Je lis un livre intéressant."
+    },
+    {
+        "french": "école",
+        "english": "school",
+        "example": "Les enfants vont à l'école tous les jours."
+    },
+    {
+        "french": "travail",
+        "english": "work",
+        "example": "Je dois finir mon travail avant demain."
+    },
+    {
+        "french": "famille",
+        "english": "family",
+        "example": "Ma famille est très importante pour moi."
+    }
+]
