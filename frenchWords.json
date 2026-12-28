@@ -96,5 +96,26 @@
         "example": "Et nous voulons savoir quelles sont ses impressions par rapport à son prix de médaille d’or. ",
         "type": "nm",
         "source": "https://apprendre.tv5monde.com/fr/exercices/a1-debutant/jeux-de-la-francophonie-trois-artistes-gagnants"
+    },
+    {
+        "french": "embarquer",
+        "english": "to board, to get on (a vehicle), to load",
+        "example": "Les passagers doivent embarquer dans les avions.",
+        "type": "v",
+        "source": "https://telequebec.tv/regarder/la-guerre-des-tuques"
+    },
+    {
+        "french": "butin",
+        "english": "booty, spoils of war",
+        "example": "Les soldats ont ramassé le butin après la bataille.",
+        "type": "nm",
+        "source": "https://telequebec.tv/regarder/la-guerre-des-tuques"
+    },
+    {
+        "french": "soupir",
+        "english": "sigh",
+        "example": "Il a soupiré de soulagement après avoir terminé le travail.",
+        "type": "nm",
+        "source": "https://telequebec.tv/regarder/la-guerre-des-tuques"
     }
 ]
