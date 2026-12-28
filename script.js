@@ -31,7 +31,7 @@ document.getElementById("searchButton").addEventListener("click", function () {
     let searchResult = document.getElementById("searchResult");
 
     if (result) {
-        searchResult.innerHTML = "<h1>" + result.french + "</h1><span class='badge text-bg-dark'>" + result.type + "</span><h3>Meaning: </h3>" + result.english + "<h3>Example: </h3>" + result.example;
+        searchResult.innerHTML = "<h1>" + result.french + "</h1><span class='badge text-bg-dark'>" + result.type + "</span><h3>Meaning: </h3>" + result.english + "<h3>Example: </h3>" + result.example + "<h3>Source: </h3>" + "<a href='" + result.source + "' target='_blank'>" + result.source + "</a>";
     } else {
         searchResult.innerHTML = "<p>Word not found!</p>";
     }
@@ -49,3 +49,11 @@ function displayWords() {
     });
 
 }
+
+document.getElementById("clearButton").addEventListener("click", function () {
+
+    document.getElementById("searchInput").value = "";
+
+    document.getElementById("searchResult").innerHTML = "";
+
+});

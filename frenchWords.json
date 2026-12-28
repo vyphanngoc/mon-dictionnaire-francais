@@ -3,61 +3,98 @@
         "french": "apprendre",
         "english": "to learn",
         "example": "J'aime apprendre le français. </br> J'apprends le français.",
-        "type": "v"
+        "type": "v",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "bonjour",
         "english": "hello, hi, good morning",
         "example": "Bonjour, comment ça va?",
-        "type": "nm"
-
+        "type": "nm",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "chat",
         "english": "cat",
         "example": "Le chat est sur le canapé.",
-        "type": "nm"
+        "type": "nm",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "chien",
         "english": "dog",
         "example": "Le chien aboie fort.",
-        "type": "nm"
+        "type": "nm",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "maison",
         "english": "house",
         "example": "La maison est grande et belle.",
-        "type": "nm"
+        "type": "nf",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "voiture",
         "english": "car",
         "example": "J'ai acheté une nouvelle voiture.",
-        "type": "nf"
+        "type": "nf",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "livre",
         "english": "book",
         "example": "Je lis un livre intéressant.",
-        "type": "nm"
+        "type": "nm",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "école",
         "english": "school",
         "example": "Les enfants vont à l'école tous les jours.",
-        "type": "nf"
+        "type": "nf",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "travail",
         "english": "work",
         "example": "Je dois finir mon travail avant demain.",
-        "type": "nm"
+        "type": "nm",
+        "source": "https://chatgpt.com/"
     },
     {
         "french": "famille",
         "english": "family",
         "example": "Ma famille est très importante pour moi.",
-        "type": "nf"
+        "type": "nf",
+        "source": "https://chatgpt.com/"
+    },
+    {
+        "french": "concours",
+        "english": "competition, contest",
+        "example": "Enfin, nous sommes à la finale des concours de la peinture, sculpture et photographie.",
+        "type": "nm",
+        "source": "https://apprendre.tv5monde.com/fr/exercices/a1-debutant/jeux-de-la-francophonie-trois-artistes-gagnants"
+    },
+    {
+        "french": "vainqueur",
+        "english": "winner, victor, conqueror",
+        "example": "C’est le grand jour, c’est aujourd’hui que nous allons découvrir les vainqueurs de ces trois concours. ",
+        "type": "nm",
+        "source": "https://apprendre.tv5monde.com/fr/exercices/a1-debutant/jeux-de-la-francophonie-trois-artistes-gagnants"
+    },
+    {
+        "french": "fierté",
+        "english": "pride, arrogance, boastfulness",
+        "example": "J’ai tellement pas les mots, c’est beaucoup, beaucoup d’émotions et une grande fierté de pouvoir représenter mon pays.",
+        "type": "nf",
+        "source": "https://apprendre.tv5monde.com/fr/exercices/a1-debutant/jeux-de-la-francophonie-trois-artistes-gagnants"
+    },
+    {
+        "french": "or",
+        "english": "gold",
+        "example": "Et nous voulons savoir quelles sont ses impressions par rapport à son prix de médaille d’or. ",
+        "type": "nm",
+        "source": "https://apprendre.tv5monde.com/fr/exercices/a1-debutant/jeux-de-la-francophonie-trois-artistes-gagnants"
     }
 ]
