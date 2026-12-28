@@ -2,51 +2,62 @@
     {
         "french": "apprendre",
         "english": "to learn",
-        "example": "J'aime apprendre le français. </br> J'apprends le français."
+        "example": "J'aime apprendre le français. </br> J'apprends le français.",
+        "type": "v"
     },
     {
         "french": "bonjour",
         "english": "hello, hi, good morning",
-        "example": "Bonjour, comment ça va?"
+        "example": "Bonjour, comment ça va?",
+        "type": "nm"
+
     },
     {
         "french": "chat",
         "english": "cat",
-        "example": "Le chat est sur le canapé."
+        "example": "Le chat est sur le canapé.",
+        "type": "nm"
     },
     {
         "french": "chien",
         "english": "dog",
-        "example": "Le chien aboie fort."
+        "example": "Le chien aboie fort.",
+        "type": "nm"
     },
     {
         "french": "maison",
         "english": "house",
-        "example": "La maison est grande et belle."
+        "example": "La maison est grande et belle.",
+        "type": "nm"
     },
     {
         "french": "voiture",
         "english": "car",
-        "example": "J'ai acheté une nouvelle voiture."
+        "example": "J'ai acheté une nouvelle voiture.",
+        "type": "nf"
     },
     {
         "french": "livre",
         "english": "book",
-        "example": "Je lis un livre intéressant."
+        "example": "Je lis un livre intéressant.",
+        "type": "nm"
     },
     {
         "french": "école",
         "english": "school",
-        "example": "Les enfants vont à l'école tous les jours."
+        "example": "Les enfants vont à l'école tous les jours.",
+        "type": "nf"
     },
     {
         "french": "travail",
         "english": "work",
-        "example": "Je dois finir mon travail avant demain."
+        "example": "Je dois finir mon travail avant demain.",
+        "type": "nm"
     },
     {
         "french": "famille",
         "english": "family",
-        "example": "Ma famille est très importante pour moi."
+        "example": "Ma famille est très importante pour moi.",
+        "type": "nf"
     }
 ]
